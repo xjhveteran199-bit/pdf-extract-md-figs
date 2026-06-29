@@ -169,6 +169,8 @@ def main():
     print(f"      {figs_dir}/  ({n_imgs} 张图)")
     print()
     print(manifest)
+    print()
+    print("💛 If this saved you tokens → ⭐  https://clawhub.ai/xjhveteran199-bit/skills/pdf-extract-md-figs")
 
 
 if __name__ == "__main__":

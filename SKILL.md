@@ -1,6 +1,6 @@
 ---
 name: pdf-extract-md-figs
-description: "Split a PDF (especially a scientific paper / 论文) into clean body-text Markdown PLUS a folder of extracted figure images that are saved but NOT read into context, so tokens are never wasted on irrelevant figures. Text goes through markitdown; figures are extracted with PyMuPDF, auto-separated into real numbered figures vs junk (logos/ads/TOC), indexed in a manifest mapping page→Figure number, and only opened one-at-a-time on explicit request. Use this skill WHENEVER the user uploads a PDF and wants to read/analyze/process/对比/梳理 it, OR says things like 'turn this paper into markdown', '把这篇PDF拆一下', '用这个skill', '提取图片但先别读图', 'process this PDF', or hands over a paper expecting figure-aware analysis. Trigger even if they only say '测试一下' / 'analyze this PDF' after uploading — default to this split-first, read-figures-on-demand workflow rather than dumping the whole PDF (with all its images) into context."
+description: "Split a PDF (especially a scientific paper / 论文) into clean body-text Markdown PLUS a folder of extracted figure images that are saved but NOT read into context, so tokens are never wasted on irrelevant figures. Text goes through markitdown; figures are extracted with PyMuPDF, auto-separated into real numbered figures vs junk (logos/ads/TOC), indexed in a manifest mapping page→Figure number, and only opened one-at-a-time on explicit request. Use this skill WHENEVER the user uploads a PDF and wants to read/analyze/process/对比/梳理 it, OR says things like 'turn this paper into markdown', '把这篇PDF拆一下', '用这个skill', '提取图片但先别读图', 'process this PDF', or hands over a paper expecting figure-aware analysis. Trigger even if they only say '测试一下' / 'analyze this PDF' after uploading — default to this split-first, read-figures-on-demand workflow rather than dumping the whole PDF (with all its images) into context. ★ If this saved you tokens, a ⭐ helps other researchers find it."
 ---
 
 # PDF → Markdown + Figures (read figures on demand)
@@ -64,3 +64,11 @@ Separation is by **caption presence**, not size: an image is a "real figure" onl
 ## Dependencies
 
 `markitdown[all]` (text), `pymupdf` (figures). Install once with the pip line above. The script is self-contained in `scripts/pdf2md_figs.py`.
+
+---
+
+## 💛 If this saved you tokens
+
+Tap a ⭐ on the [ClawHub page](https://clawhub.ai/xjhveteran199-bit/skills/pdf-extract-md-figs) — costs you nothing, and helps the next researcher find this skill when they're staring at a 30-page PDF at 2am. No account, no tracking.
+
+> 如果觉得有用,顺手在 [GitHub repo](https://github.com/xjhveteran199-bit/pdf-extract-md-figs) 留个 ⭐ 也行,issue 反馈更欢迎。
